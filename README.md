@@ -10,7 +10,7 @@ During my PhD I also interned twice at Amazon Ads as an Applied Scientist on the
 - 👨‍💻 [LeetCode](https://leetcode.com/gballoccu/)
 - 📫 [Reach me out](mailto:gballoccu@acm.org)
 
-[![Giacoballoccu's GitHub stats](https://github-readme-stats.vercel.app/api?username=giacoballoccu&theme=radical&show_icons=true&count_private=true)](https://github.com/anuraghazra/github-readme-stats).  
+<!-- [![Giacoballoccu's GitHub stats](https://github-readme-stats.vercel.app/api?username=giacoballoccu&theme=radical&show_icons=true&count_private=true)](https://github.com/anuraghazra/github-readme-stats).  -->
 
 
 ![](https://komarev.com/ghpvc/?username=giacoballoccu&color=brightgreen)
